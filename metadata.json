@@ -1,0 +1,6 @@
+{
+  "name": "Sales & Revenue Dashboard",
+  "description": "An interactive sales and revenue analysis dashboard with data import, standard and custom KPIs, slicers, filtering, and automated enterprise reporting systems with executive advisory capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
